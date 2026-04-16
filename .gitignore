@@ -1,0 +1,41 @@
+# Dependencias
+node_modules/
+jspm_packages/
+typings/
+
+# Construcción y salida
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Medio ambiente (¡IMPORTANTE!)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Docker
+.docker/
+# Ignoramos datos locales de postgres si decidieras mapear a una carpeta local en lugar de volumen
+# pgdata/
+
+# IDEs y Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Otros
+coverage/
+.cache/
